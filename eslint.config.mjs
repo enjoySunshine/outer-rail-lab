@@ -161,6 +161,7 @@ export default tseslint.config(
       "demo/edit/js/edit.js",
       "demo/edit/src/*.js",
       "scripts/**/*.mjs",
+      "outer-rail/**/*.mjs",
       "test/integrations/**/*.mjs",
       "eslint.config.mjs",
     ],
